@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+distilbert_svd_compressed.pth
+notebooks/distilbert_svd_compressed.pth
+notebooks/distilbert_svd_compressed/
