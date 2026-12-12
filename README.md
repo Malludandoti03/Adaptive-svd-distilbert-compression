@@ -56,3 +56,15 @@ python main.py --max_acc_drop 1.5 --device cpu
 ```bash
 python huggingface_distilbert_demo.py --max_acc_drop 1.0 --device cuda
 ```
+## Download link from pre-release page
+## Pretrained Model
+
+The compressed DistilBERT checkpoint (about 229 MB) is available on the
+[Releases page](https://github.com/Malludandoti03/Adaptive-svd-distilbert-compression/releases).
+Download `distilbert_svd_compressed.pth` and place it in the project root.
+
+## Results
+
+![Pareto Tradeoff](pareto_tradeoff_curve.png)
+![Layer Sensitivity](layer_sensitivity_barchart.png)
+![Singular Value Spectra](singular_value_spectra.png)
